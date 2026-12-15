@@ -1,0 +1,9 @@
+﻿# Local Android SDK and emulator images
+/.android-sdk/
+/.android-avd/
+
+# Android build output and machine-specific configuration
+/android-play/.gradle/
+/android-play/**/build/
+/android-play/local.properties
+/android-play/release-signing/
